@@ -1,0 +1,24 @@
+manifestVersion: 1
+id: cricket-shelf-mediarium
+category: media
+name: Mediarium
+version: "4.1.3"
+tagline: Manage your movies, TV, music and books
+description: >-
+  Manage your media library and configure your own indexers and downloaders
+  from a single web interface. Open Mediarium after installation to create
+  your account and complete the setup wizard.
+developer: Mediarium
+website: https://mediarium.app
+repo: https://github.com/rdborg/Mediarium
+support: https://github.com/rdborg/Mediarium/issues
+icon: https://raw.githubusercontent.com/rdborg/Mediarium/v4.1.3/branding/mediarium-icon-512.png
+gallery:
+  - https://raw.githubusercontent.com/rdborg/Mediarium/v4.1.3/docs/images/dashboard.png
+  - https://raw.githubusercontent.com/rdborg/Mediarium/v4.1.3/docs/images/discover.png
+  - https://raw.githubusercontent.com/rdborg/Mediarium/v4.1.3/docs/images/library.png
+port: 8264
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

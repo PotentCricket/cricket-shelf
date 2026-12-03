@@ -1,0 +1,19 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: cricket-shelf-mediarium_web_1
+      APP_PORT: "8264"
+
+  web:
+    image: ghcr.io/rdborg/mediarium:4.1.3@sha256:128a357281bd79e7cf471d6efe716b287b133ecf2fa440c69235083f20497cdd
+    restart: unless-stopped
+    stop_grace_period: 1m
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      DOWNLOADS_DIR: /data/downloads
+      MOVIES_DIR: /data/movies
+      TV_DIR: /data/tv
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/media:/data
